@@ -53,4 +53,4 @@ Requests never go from the browser to the LLM directly: the backend assembles th
 
 ## Contact
 
-Happy to walk through the system in an interview - GitHub: [@salomat423](https://github.com/salomat423)
+Happy to walk through the system - GitHub: [@salomat423](https://github.com/salomat423)
